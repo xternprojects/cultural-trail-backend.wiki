@@ -1,4 +1,5 @@
 Developers:
-* Anthony Natoli (anthonynatoli)
+* Lead: Anthony Natoli (anthonynatoli)
 * Tomas Kratka (tomaskratka)
-* Deep (hermes95)
+* Kyle Fischer (fische17)
+* (Kyle Potts (kylepotts) - mostly focusing on Android)

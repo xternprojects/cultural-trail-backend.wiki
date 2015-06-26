@@ -1,5 +1,3 @@
-Routes:
-
 ### GET /issues #
 Payload:
 

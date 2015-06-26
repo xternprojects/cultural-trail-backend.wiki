@@ -1,3 +1,5 @@
+<b>Base URL: http://culturaltrail.herokuapp.com</b>
+
 ### GET /issues #
 <i>Response:</i>
 

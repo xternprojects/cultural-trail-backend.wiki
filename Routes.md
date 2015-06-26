@@ -1,5 +1,5 @@
 ### GET /issues #
-Response:
+<i>Response:</i>
 
     [
         {
@@ -18,7 +18,7 @@ Response:
 
 ### POST /issue
 
-Request:
+<i>Request:</i>
 
     {
         "name": STRING,
@@ -33,7 +33,7 @@ Request:
         "resolvedDate": DATE
     }
 
-Response:
+<i>Response:</i>
 
 If successfully created or updated: <b>200 OK</b>
 

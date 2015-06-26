@@ -15,7 +15,8 @@
             "open": BOOLEAN,
             "reportedDate": DATE,
             "resolvedDate": DATE
-        }
+        },
+        ...
     ]
 
 ### POST /issue

@@ -2,6 +2,7 @@
 
 ### GET /issues #
 You can filter the response using GET parameters. For example, `http://culturaltrail.herokuapp.com/issues?open=false` will only send issues that are closed.
+
 <i>Response:</i>
 
     [

@@ -18,7 +18,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
             "priority": NUMBER,
             "open": BOOLEAN,
             "reportedDate": DATE,
-            "resolvedDate": DATE
+            "resolvedDate": DATE || null
         },
         ...
     ]
@@ -50,6 +50,45 @@ Returns successfully created Mongo document:
         resolvedDate: null,
         reportedDate: "2015-06-28T17:13:50.957Z",
         open: true,
+        priority: 1,
+        description: "Issue description",
+        name: "Issue name",
+        location: {
+            long: -86.158,
+            lat: 39.791
+        }
+    }
+
+If failed: <b>400 Bad Request</b>
+
+    {
+        "error": STRING
+    }
+
+
+### PUT /issue
+
+<i>JSON Payload:</i>
+
+    {
+        "_id": mongo id,
+        "key_to_change": "new_value",
+        "another_key_to_change": "new_value",
+        ...
+    }
+
+<i>Response:</i>
+
+If successfully created or updated: <b>200 OK</b>
+    
+Returns successfully updated Mongo document:
+
+    {
+        __v: 0,
+        _id: "5599cc8f81def811001df6a1",
+        resolvedDate: Date || null,
+        reportedDate: "2015-06-28T17:13:50.957Z",
+        open: true || false,
         priority: 1,
         description: "Issue description",
         name: "Issue name",

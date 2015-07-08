@@ -3,6 +3,8 @@
 ### GET /issues #
 You can filter the response using GET parameters. For example, `/issues?open=false` will only send issues that are closed.
 
+For pagination use the following parameters: `pageSize` and `pageNumber`. For example, `/issues?pageSize=5&pageNumber=2` will retrieve issues 6 through 10 of the given query.
+
 <i>Response:</i>
 
     [

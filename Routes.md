@@ -9,6 +9,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
 
     [
         {
+            "_id": STRING,
             "name": STRING,
             "description": STRING,
             "location": {

@@ -23,7 +23,7 @@ You can filter the response using GET parameters. For example, `/issues?open=fal
 
 ### POST /issue
 
-<i>Request:</i>
+<i>JSON Payload:</i>
 
     {
         "name": STRING,

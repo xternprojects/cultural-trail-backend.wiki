@@ -33,9 +33,7 @@ You can filter the response using GET parameters. For example, `/issues?open=fal
             "long": NUMBER
         },
         "priority": NUMBER,
-        "open": BOOLEAN,
-        "reportedDate": DATE,
-        "resolvedDate": DATE
+        "open": BOOLEAN
     }
 
 <i>Response:</i>

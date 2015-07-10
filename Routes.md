@@ -12,6 +12,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
             "_id": STRING,
             "name": STRING,
             "description": STRING,
+            "reportedBy": STRING,
             "location": {
                 "lat": NUMBER,
                 "long": NUMBER
@@ -31,6 +32,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
     {
         "name": STRING,
         "description": STRING,
+        "reportedBy": STRING,
         "location": {
             "lat": NUMBER,
             "long": NUMBER
@@ -52,6 +54,7 @@ Returns successfully created Mongo document:
         reportedDate: "2015-06-28T17:13:50.957Z",
         open: true,
         priority: 1,
+        reportedBy: "Issue reporter",
         description: "Issue description",
         name: "Issue name",
         location: {
@@ -91,6 +94,7 @@ Returns successfully updated Mongo document:
         reportedDate: "2015-06-28T17:13:50.957Z",
         open: true || false,
         priority: 1,
+        reportedBy: "Issue reporter",
         description: "Issue description",
         name: "Issue name",
         location: {

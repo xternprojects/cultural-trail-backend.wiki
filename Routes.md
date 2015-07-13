@@ -13,6 +13,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
             "name": STRING,
             "description": STRING,
             "reportedBy": STRING,
+            "picture": URL,
             "location": {
                 "lat": NUMBER,
                 "long": NUMBER

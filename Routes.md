@@ -13,7 +13,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
             "name": STRING,
             "description": STRING,
             "reportedBy": STRING,
-            "picture": URL,
+            "picture": URL || null,
             "location": {
                 "lat": NUMBER,
                 "long": NUMBER
@@ -34,6 +34,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
         "name": STRING,
         "description": STRING,
         "reportedBy": STRING,
+        "picture": URL || null,
         "location": {
             "lat": NUMBER,
             "long": NUMBER
@@ -58,6 +59,7 @@ Returns successfully created Mongo document:
         reportedBy: "Issue reporter",
         description: "Issue description",
         name: "Issue name",
+        picture: image url,
         location: {
             long: -86.158,
             lat: 39.791
@@ -98,6 +100,7 @@ Returns successfully updated Mongo document:
         reportedBy: "Issue reporter",
         description: "Issue description",
         name: "Issue name",
+        picture: "image url"
         location: {
             long: -86.158,
             lat: 39.791

@@ -113,8 +113,8 @@ If failed: <b>400 Bad Request</b>
         "error": STRING
     }
 
-### GET /picture #
-Call this route when you are about to upload an image to Cloudinary. If you want to assign a name to the image instead of a random name assigned by Cloudinary, send the request as `/picture?public_id=picture_name`
+### GET /picture/auth #
+Call this route when you are about to upload an image to Cloudinary. If you want to assign a name to the image instead of a random name assigned by Cloudinary, send the request as `/picture/auth?public_id=picture_name`
 
 <i>Response:</i>
 

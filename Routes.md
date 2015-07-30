@@ -26,7 +26,7 @@ For pagination use the following parameters: `pageSize` and `pageNumber`. For ex
         ...
     ]
 
-### POST /issue
+### POST /issues
 
 <i>JSON Payload:</i>
 
@@ -73,7 +73,7 @@ If failed: <b>400 Bad Request</b>
     }
 
 
-### PUT /issue
+### PUT /issues
 
 <i>JSON Payload:</i>
 
@@ -112,6 +112,22 @@ If failed: <b>400 Bad Request</b>
     {
         "error": STRING
     }
+
+
+### DELETE /issues
+Deletes issues by id. Pass in ids as an array of JSON objects in payload.
+
+<i>JSON Payload:</i>
+
+    [
+      {"_id": mongo id},
+      {"_id": another id},
+      ...
+    ]
+
+<i>Response:</i>
+
+If successfully deleted: <b>200 OK</b>
 
 ### GET /picture/auth #
 Call this route when you are about to upload an image to Cloudinary. If you want to assign a name to the image instead of a random name assigned by Cloudinary, send the request as `/picture/auth?public_id=picture_name`
